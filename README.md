@@ -1,2 +1,20 @@
-# Calculo-Derivar-Integrar
-Integra esta función, Derivar las opciones .... etc
+# Cálculo: derivar e integrar, poco a poco 🧮
+
+Aprender a derivar e integrar desde cero, con explicaciones muy sencillas
+(como para niños), ejercicios con funciones y soluciones al final de cada lección.
+
+**Meta final:** llegar a la integración por partes sin miedo.
+
+## Lecciones
+
+1. [¿Qué es derivar? La regla de la potencia](lecciones/01-que-es-derivar.md)
+
+## El camino
+
+1. ✅ Qué es derivar + regla de la potencia
+2. Derivar productos y cocientes
+3. Regla de la cadena, seno, coseno y `eˣ`
+4. ¿Qué es integrar? El camino de vuelta
+5. Integrales fáciles
+6. Integración por partes
+7. Ejercicios mezclados
